@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "326237595976",
+    "project_id": "zenglow-46e6e",
+    "storage_bucket": "zenglow-46e6e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:326237595976:android:7d7c6970a36e298c652b7d",
+        "android_client_info": {
+          "package_name": "com.example.zenglow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQGxEI2QbPsqw5BzMgpVCwDrWJpG8SXLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
